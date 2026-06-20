@@ -1,0 +1,26 @@
+{
+  "name": "veeqo-connector",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Reference integration that syncs a Veeqo WMS with DropRFID over the public API.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dev": "tsx watch src/index.ts",
+    "sync": "tsx src/index.ts --sync-once",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "tsx": "^4.19.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.16.11",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.4"
+  }
+}
